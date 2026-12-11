@@ -1,0 +1,25 @@
+{
+  "plans": [
+    {
+      "id": "1_month",
+      "title": "اشتراک یک ماهه",
+      "price": 145,
+      "duration": 30,
+      "discount": 0
+    },
+    {
+      "id": "3_month",
+      "title": "اشتراک سه ماهه",
+      "price": 295,
+      "duration": 90,
+      "discount": 0
+    },
+    {
+      "id": "1_year",
+      "title": "اشتراک یک ساله",
+      "price": 995,
+      "duration": 365,
+      "discount": 0
+    }
+  ]
+}
